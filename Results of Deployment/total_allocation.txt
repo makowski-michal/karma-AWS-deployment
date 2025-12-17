@@ -1,0 +1,28 @@
+=========== MAXMIN ===========
+Client A: demand=805 alloc=579
+Client B: demand=925 alloc=800
+Client C: demand=774 alloc=773
+Client D: demand=887 alloc=809
+Client E: demand=1194 alloc=839
+
+
+=========== KARMA ===========
+Client A: demand=805 alloc=712
+Client B: demand=925 alloc=773
+Client C: demand=774 alloc=754
+Client D: demand=887 alloc=785
+Client E: demand=1194 alloc=776
+
+
+=========== SMALL TEST ===========
+Client A: demand=6 alloc=5
+Client B: demand=6 alloc=5
+Client C: demand=6 alloc=5
+
+
+=========== STATIC ===========
+Client A: demand=805 alloc=800
+Client B: demand=925 alloc=800
+Client C: demand=774 alloc=800
+Client D: demand=887 alloc=800
+Client E: demand=1194 alloc=800

@@ -1,0 +1,16 @@
+Client A starting...
+Controller: http://172.31.20.145:5000
+Quanta: 100
+Q0: demand=25, alloc=8, cred=0
+Q10: demand=5, alloc=8, cred=0
+Q20: demand=24, alloc=8, cred=0
+Q30: demand=6, alloc=8, cred=0
+Q40: demand=25, alloc=8, cred=0
+Q50: demand=5, alloc=8, cred=0
+Q60: demand=25, alloc=8, cred=0
+Q70: demand=6, alloc=8, cred=0
+Q80: demand=27, alloc=8, cred=0
+Q90: demand=5, alloc=8, cred=0
+Total demand: 805
+Total allocation: 800
+Final credits: 0

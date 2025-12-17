@@ -1,0 +1,7 @@
+Client A starting...
+Controller: http://172.31.20.145:5000
+Quanta: 3
+Q0: demand=4, alloc=4, cred=20
+Total demand: 6
+Total allocation: 5
+Final credits: 18

@@ -1,0 +1,290 @@
+====================== STATIC ======================
+Client A: demand=805 alloc=800
+Client B: demand=925 alloc=800
+Client C: demand=774 alloc=800
+Client D: demand=887 alloc=800
+Client E: demand=1194 alloc=800
+
+Client A starting...
+Controller: http://172.31.20.145:5000
+Quanta: 100
+Q0: demand=25, alloc=8, cred=0
+Q10: demand=5, alloc=8, cred=0
+Q20: demand=24, alloc=8, cred=0
+Q30: demand=6, alloc=8, cred=0
+Q40: demand=25, alloc=8, cred=0
+Q50: demand=5, alloc=8, cred=0
+Q60: demand=25, alloc=8, cred=0
+Q70: demand=6, alloc=8, cred=0
+Q80: demand=27, alloc=8, cred=0
+Q90: demand=5, alloc=8, cred=0
+Total demand: 805
+Total allocation: 800
+Final credits: 0
+Client B starting...
+Controller: http://172.31.20.145:5000
+Quanta: 100
+Q0: demand=9, alloc=8, cred=0
+Q10: demand=11, alloc=8, cred=0
+Q20: demand=5, alloc=8, cred=0
+Q30: demand=14, alloc=8, cred=0
+Q40: demand=7, alloc=8, cred=0
+Q50: demand=9, alloc=8, cred=0
+Q60: demand=11, alloc=8, cred=0
+Q70: demand=6, alloc=8, cred=0
+Q80: demand=13, alloc=8, cred=0
+Q90: demand=6, alloc=8, cred=0
+Total demand: 925
+Total allocation: 800
+Final credits: 0
+Client C starting...
+Controller: http://172.31.20.145:5000
+Quanta: 100
+Q0: demand=6, alloc=8, cred=0
+Q10: demand=7, alloc=8, cred=0
+Q20: demand=7, alloc=8, cred=0
+Q30: demand=6, alloc=8, cred=0
+Q40: demand=7, alloc=8, cred=0
+Q50: demand=8, alloc=8, cred=0
+Q60: demand=9, alloc=8, cred=0
+Q70: demand=9, alloc=8, cred=0
+Q80: demand=8, alloc=8, cred=0
+Q90: demand=9, alloc=8, cred=0
+Total demand: 774
+Total allocation: 800
+Final credits: 0
+Client D starting...
+Controller: http://172.31.20.145:5000
+Quanta: 100
+Q0: demand=10, alloc=8, cred=0
+Q10: demand=11, alloc=8, cred=0
+Q20: demand=10, alloc=8, cred=0
+Q30: demand=12, alloc=8, cred=0
+Q40: demand=9, alloc=8, cred=0
+Q50: demand=14, alloc=8, cred=0
+Q60: demand=11, alloc=8, cred=0
+Q70: demand=13, alloc=8, cred=0
+Q80: demand=12, alloc=8, cred=0
+Q90: demand=12, alloc=8, cred=0
+Total demand: 887
+Total allocation: 800
+Final credits: 0
+Client E starting...
+Controller: http://172.31.20.145:5000
+Quanta: 100
+Q0: demand=10, alloc=8, cred=0
+Q10: demand=12, alloc=8, cred=0
+Q20: demand=5, alloc=8, cred=0
+Q30: demand=14, alloc=8, cred=0
+Q40: demand=7, alloc=8, cred=0
+Q50: demand=9, alloc=8, cred=0
+Q60: demand=12, alloc=8, cred=0
+Q70: demand=28, alloc=8, cred=0
+Q80: demand=14, alloc=8, cred=0
+Q90: demand=7, alloc=8, cred=0
+Total demand: 1194
+Total allocation: 800
+Final credits: 0
+
+====================== MAXMIN ======================
+Client A: demand=805 alloc=579
+Client B: demand=925 alloc=800
+Client C: demand=774 alloc=773
+Client D: demand=887 alloc=809
+Client E: demand=1194 alloc=839
+
+Client A starting...
+Controller: http://172.31.20.145:5000
+Quanta: 100
+Q0: demand=25, alloc=8, cred=0
+Q10: demand=5, alloc=5, cred=0
+Q20: demand=24, alloc=13, cred=0
+Q30: demand=6, alloc=6, cred=0
+Q40: demand=25, alloc=10, cred=0
+Q50: demand=5, alloc=5, cred=0
+Q60: demand=25, alloc=8, cred=0
+Q70: demand=6, alloc=6, cred=0
+Q80: demand=27, alloc=8, cred=0
+Q90: demand=5, alloc=5, cred=0
+Total demand: 805
+Total allocation: 579
+Final credits: 0
+Client B starting...
+Controller: http://172.31.20.145:5000
+Quanta: 100
+Q0: demand=9, alloc=9, cred=0
+Q10: demand=11, alloc=10, cred=0
+Q20: demand=5, alloc=5, cred=0
+Q30: demand=14, alloc=9, cred=0
+Q40: demand=7, alloc=7, cred=0
+Q50: demand=9, alloc=9, cred=0
+Q60: demand=11, alloc=8, cred=0
+Q70: demand=6, alloc=6, cred=0
+Q80: demand=13, alloc=8, cred=0
+Q90: demand=6, alloc=6, cred=0
+Total demand: 925
+Total allocation: 800
+Final credits: 0
+Client C starting...
+Controller: http://172.31.20.145:5000
+Quanta: 100
+Q0: demand=6, alloc=6, cred=0
+Q10: demand=7, alloc=7, cred=0
+Q20: demand=7, alloc=7, cred=0
+Q30: demand=6, alloc=6, cred=0
+Q40: demand=7, alloc=7, cred=0
+Q50: demand=8, alloc=8, cred=0
+Q60: demand=9, alloc=8, cred=0
+Q70: demand=9, alloc=9, cred=0
+Q80: demand=8, alloc=8, cred=0
+Q90: demand=9, alloc=9, cred=0
+Total demand: 774
+Total allocation: 773
+Final credits: 0
+Client D starting...
+Controller: http://172.31.20.145:5000
+Quanta: 100
+Q0: demand=10, alloc=9, cred=0
+Q10: demand=11, alloc=9, cred=0
+Q20: demand=10, alloc=10, cred=0
+Q30: demand=12, alloc=10, cred=0
+Q40: demand=9, alloc=9, cred=0
+Q50: demand=14, alloc=9, cred=0
+Q60: demand=11, alloc=8, cred=0
+Q70: demand=13, alloc=10, cred=0
+Q80: demand=12, alloc=8, cred=0
+Q90: demand=12, alloc=12, cred=0
+Total demand: 887
+Total allocation: 809
+Final credits: 0
+Client E starting...
+Controller: http://172.31.20.145:5000
+Quanta: 100
+Q0: demand=10, alloc=8, cred=0
+Q10: demand=12, alloc=9, cred=0
+Q20: demand=5, alloc=5, cred=0
+Q30: demand=14, alloc=9, cred=0
+Q40: demand=7, alloc=7, cred=0
+Q50: demand=9, alloc=9, cred=0
+Q60: demand=12, alloc=8, cred=0
+Q70: demand=28, alloc=9, cred=0
+Q80: demand=14, alloc=8, cred=0
+Q90: demand=7, alloc=7, cred=0
+Total demand: 1194
+Total allocation: 839
+Final credits: 0
+
+====================== SMALL TEST ======================
+Client A: demand=6 alloc=5
+Client B: demand=6 alloc=5
+Client C: demand=6 alloc=5
+
+Client A starting...
+Controller: http://172.31.20.145:5000
+Quanta: 3
+Q0: demand=4, alloc=4, cred=20
+Total demand: 6
+Total allocation: 5
+Final credits: 18
+Client B starting...
+Controller: http://172.31.20.145:5000
+Quanta: 3
+Q0: demand=1, alloc=1, cred=20
+Total demand: 6
+Total allocation: 5
+Final credits: 18
+Client C starting...
+Controller: http://172.31.20.145:5000
+Quanta: 3
+Q0: demand=1, alloc=1, cred=20
+Total demand: 6
+Total allocation: 5
+Final credits: 21
+
+====================== KARMA ======================
+Client A: demand=805 alloc=712
+Client B: demand=925 alloc=773
+Client C: demand=774 alloc=754
+Client D: demand=887 alloc=785
+Client E: demand=1194 alloc=776
+
+Client A starting...
+Controller: http://172.31.20.145:5000
+Quanta: 100
+Q0: demand=25, alloc=8, cred=5010
+Q10: demand=5, alloc=5, cred=5131
+Q20: demand=24, alloc=24, cred=5255
+Q30: demand=6, alloc=6, cred=5335
+Q40: demand=25, alloc=24, cred=5462
+Q50: demand=5, alloc=5, cred=5532
+Q60: demand=25, alloc=24, cred=5659
+Q70: demand=6, alloc=6, cred=5740
+Q80: demand=27, alloc=24, cred=5866
+Q90: demand=5, alloc=5, cred=5943
+Total demand: 805
+Total allocation: 712
+Final credits: 6044
+Client B starting...
+Controller: http://172.31.20.145:5000
+Quanta: 100
+Q0: demand=9, alloc=9, cred=5010
+Q10: demand=11, alloc=8, cred=5097
+Q20: demand=5, alloc=4, cred=5203
+Q30: demand=14, alloc=12, cred=5296
+Q40: demand=7, alloc=4, cred=5381
+Q50: demand=9, alloc=9, cred=5499
+Q60: demand=11, alloc=4, cred=5585
+Q70: demand=6, alloc=6, cred=5708
+Q80: demand=13, alloc=4, cred=5793
+Q90: demand=6, alloc=6, cred=5887
+Total demand: 925
+Total allocation: 773
+Final credits: 5987
+Client C starting...
+Controller: http://172.31.20.145:5000
+Quanta: 100
+Q0: demand=6, alloc=6, cred=5010
+Q10: demand=7, alloc=7, cred=5120
+Q20: demand=7, alloc=4, cred=5223
+Q30: demand=6, alloc=6, cred=5332
+Q40: demand=7, alloc=4, cred=5438
+Q50: demand=8, alloc=8, cred=5531
+Q60: demand=9, alloc=4, cred=5629
+Q70: demand=9, alloc=9, cred=5728
+Q80: demand=8, alloc=4, cred=5823
+Q90: demand=9, alloc=9, cred=5933
+Total demand: 774
+Total allocation: 754
+Final credits: 6007
+Client D starting...
+Controller: http://172.31.20.145:5000
+Quanta: 100
+Q0: demand=10, alloc=9, cred=5010
+Q10: demand=11, alloc=11, cred=5104
+Q20: demand=10, alloc=4, cred=5170
+Q30: demand=12, alloc=5, cred=5290
+Q40: demand=9, alloc=4, cred=5388
+Q50: demand=14, alloc=9, cred=5491
+Q60: demand=11, alloc=4, cred=5593
+Q70: demand=13, alloc=13, cred=5694
+Q80: demand=12, alloc=4, cred=5785
+Q90: demand=12, alloc=12, cred=5900
+Total demand: 887
+Total allocation: 785
+Final credits: 5978
+Client E starting...
+Controller: http://172.31.20.145:5000
+Quanta: 100
+Q0: demand=10, alloc=8, cred=5010
+Q10: demand=12, alloc=9, cred=5098
+Q20: demand=5, alloc=4, cred=5198
+Q30: demand=14, alloc=11, cred=5296
+Q40: demand=7, alloc=4, cred=5381
+Q50: demand=9, alloc=9, cred=5497
+Q60: demand=12, alloc=4, cred=5584
+Q70: demand=28, alloc=6, cred=5680
+Q80: demand=14, alloc=4, cred=5783
+Q90: demand=7, alloc=7, cred=5886
+Total demand: 1194
+Total allocation: 776
+Final credits: 5984

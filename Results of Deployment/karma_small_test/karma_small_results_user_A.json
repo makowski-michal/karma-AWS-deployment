@@ -1,0 +1,20 @@
+[
+  {
+    "quantum": 0,
+    "demand": 4,
+    "allocation": 4,
+    "credits": 20
+  },
+  {
+    "quantum": 1,
+    "demand": 0,
+    "allocation": 0,
+    "credits": 17
+  },
+  {
+    "quantum": 2,
+    "demand": 2,
+    "allocation": 1,
+    "credits": 18
+  }
+]

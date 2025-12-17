@@ -1,0 +1,602 @@
+[
+  {
+    "quantum": 0,
+    "demand": 10,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 1,
+    "demand": 11,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 2,
+    "demand": 12,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 3,
+    "demand": 13,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 4,
+    "demand": 14,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 5,
+    "demand": 14,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 6,
+    "demand": 14,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 7,
+    "demand": 14,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 8,
+    "demand": 14,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 9,
+    "demand": 13,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 10,
+    "demand": 12,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 11,
+    "demand": 11,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 12,
+    "demand": 10,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 13,
+    "demand": 9,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 14,
+    "demand": 8,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 15,
+    "demand": 7,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 16,
+    "demand": 6,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 17,
+    "demand": 5,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 18,
+    "demand": 5,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 19,
+    "demand": 5,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 20,
+    "demand": 5,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 21,
+    "demand": 5,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 22,
+    "demand": 6,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 23,
+    "demand": 7,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 24,
+    "demand": 8,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 25,
+    "demand": 9,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 26,
+    "demand": 11,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 27,
+    "demand": 12,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 28,
+    "demand": 13,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 29,
+    "demand": 14,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 30,
+    "demand": 14,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 31,
+    "demand": 14,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 32,
+    "demand": 14,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 33,
+    "demand": 14,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 34,
+    "demand": 13,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 35,
+    "demand": 12,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 36,
+    "demand": 11,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 37,
+    "demand": 10,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 38,
+    "demand": 9,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 39,
+    "demand": 8,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 40,
+    "demand": 7,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 41,
+    "demand": 6,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 42,
+    "demand": 5,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 43,
+    "demand": 5,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 44,
+    "demand": 5,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 45,
+    "demand": 5,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 46,
+    "demand": 5,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 47,
+    "demand": 6,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 48,
+    "demand": 7,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 49,
+    "demand": 8,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 50,
+    "demand": 9,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 51,
+    "demand": 11,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 52,
+    "demand": 12,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 53,
+    "demand": 13,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 54,
+    "demand": 14,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 55,
+    "demand": 28,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 56,
+    "demand": 28,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 57,
+    "demand": 28,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 58,
+    "demand": 14,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 59,
+    "demand": 13,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 60,
+    "demand": 12,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 61,
+    "demand": 11,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 62,
+    "demand": 10,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 63,
+    "demand": 9,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 64,
+    "demand": 28,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 65,
+    "demand": 28,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 66,
+    "demand": 28,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 67,
+    "demand": 5,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 68,
+    "demand": 28,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 69,
+    "demand": 28,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 70,
+    "demand": 28,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 71,
+    "demand": 28,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 72,
+    "demand": 6,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 73,
+    "demand": 7,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 74,
+    "demand": 8,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 75,
+    "demand": 9,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 76,
+    "demand": 11,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 77,
+    "demand": 12,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 78,
+    "demand": 13,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 79,
+    "demand": 14,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 80,
+    "demand": 14,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 81,
+    "demand": 14,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 82,
+    "demand": 14,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 83,
+    "demand": 14,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 84,
+    "demand": 28,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 85,
+    "demand": 28,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 86,
+    "demand": 28,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 87,
+    "demand": 10,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 88,
+    "demand": 9,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 89,
+    "demand": 8,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 90,
+    "demand": 7,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 91,
+    "demand": 6,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 92,
+    "demand": 5,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 93,
+    "demand": 5,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 94,
+    "demand": 5,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 95,
+    "demand": 5,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 96,
+    "demand": 5,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 97,
+    "demand": 6,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 98,
+    "demand": 7,
+    "allocation": 8,
+    "credits": 0
+  },
+  {
+    "quantum": 99,
+    "demand": 8,
+    "allocation": 8,
+    "credits": 0
+  }
+]

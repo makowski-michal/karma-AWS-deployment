@@ -1,0 +1,602 @@
+[
+  {
+    "quantum": 0,
+    "demand": 10,
+    "allocation": 8,
+    "credits": 5010
+  },
+  {
+    "quantum": 1,
+    "demand": 11,
+    "allocation": 10,
+    "credits": 5020
+  },
+  {
+    "quantum": 2,
+    "demand": 12,
+    "allocation": 8,
+    "credits": 5028
+  },
+  {
+    "quantum": 3,
+    "demand": 13,
+    "allocation": 8,
+    "credits": 5038
+  },
+  {
+    "quantum": 4,
+    "demand": 14,
+    "allocation": 12,
+    "credits": 5048
+  },
+  {
+    "quantum": 5,
+    "demand": 14,
+    "allocation": 9,
+    "credits": 5054
+  },
+  {
+    "quantum": 6,
+    "demand": 14,
+    "allocation": 7,
+    "credits": 5063
+  },
+  {
+    "quantum": 7,
+    "demand": 14,
+    "allocation": 11,
+    "credits": 5074
+  },
+  {
+    "quantum": 8,
+    "demand": 14,
+    "allocation": 8,
+    "credits": 5081
+  },
+  {
+    "quantum": 9,
+    "demand": 13,
+    "allocation": 11,
+    "credits": 5091
+  },
+  {
+    "quantum": 10,
+    "demand": 12,
+    "allocation": 9,
+    "credits": 5098
+  },
+  {
+    "quantum": 11,
+    "demand": 11,
+    "allocation": 11,
+    "credits": 5107
+  },
+  {
+    "quantum": 12,
+    "demand": 10,
+    "allocation": 7,
+    "credits": 5113
+  },
+  {
+    "quantum": 13,
+    "demand": 9,
+    "allocation": 9,
+    "credits": 5124
+  },
+  {
+    "quantum": 14,
+    "demand": 8,
+    "allocation": 8,
+    "credits": 5133
+  },
+  {
+    "quantum": 15,
+    "demand": 7,
+    "allocation": 7,
+    "credits": 5141
+  },
+  {
+    "quantum": 16,
+    "demand": 6,
+    "allocation": 6,
+    "credits": 5152
+  },
+  {
+    "quantum": 17,
+    "demand": 5,
+    "allocation": 5,
+    "credits": 5164
+  },
+  {
+    "quantum": 18,
+    "demand": 5,
+    "allocation": 5,
+    "credits": 5174
+  },
+  {
+    "quantum": 19,
+    "demand": 5,
+    "allocation": 5,
+    "credits": 5186
+  },
+  {
+    "quantum": 20,
+    "demand": 5,
+    "allocation": 4,
+    "credits": 5198
+  },
+  {
+    "quantum": 21,
+    "demand": 5,
+    "allocation": 4,
+    "credits": 5212
+  },
+  {
+    "quantum": 22,
+    "demand": 6,
+    "allocation": 4,
+    "credits": 5226
+  },
+  {
+    "quantum": 23,
+    "demand": 7,
+    "allocation": 7,
+    "credits": 5240
+  },
+  {
+    "quantum": 24,
+    "demand": 8,
+    "allocation": 8,
+    "credits": 5250
+  },
+  {
+    "quantum": 25,
+    "demand": 9,
+    "allocation": 9,
+    "credits": 5260
+  },
+  {
+    "quantum": 26,
+    "demand": 11,
+    "allocation": 11,
+    "credits": 5269
+  },
+  {
+    "quantum": 27,
+    "demand": 12,
+    "allocation": 11,
+    "credits": 5276
+  },
+  {
+    "quantum": 28,
+    "demand": 13,
+    "allocation": 11,
+    "credits": 5283
+  },
+  {
+    "quantum": 29,
+    "demand": 14,
+    "allocation": 12,
+    "credits": 5290
+  },
+  {
+    "quantum": 30,
+    "demand": 14,
+    "allocation": 11,
+    "credits": 5296
+  },
+  {
+    "quantum": 31,
+    "demand": 14,
+    "allocation": 9,
+    "credits": 5303
+  },
+  {
+    "quantum": 32,
+    "demand": 14,
+    "allocation": 11,
+    "credits": 5312
+  },
+  {
+    "quantum": 33,
+    "demand": 14,
+    "allocation": 8,
+    "credits": 5319
+  },
+  {
+    "quantum": 34,
+    "demand": 13,
+    "allocation": 9,
+    "credits": 5329
+  },
+  {
+    "quantum": 35,
+    "demand": 12,
+    "allocation": 11,
+    "credits": 5338
+  },
+  {
+    "quantum": 36,
+    "demand": 11,
+    "allocation": 10,
+    "credits": 5345
+  },
+  {
+    "quantum": 37,
+    "demand": 10,
+    "allocation": 10,
+    "credits": 5353
+  },
+  {
+    "quantum": 38,
+    "demand": 9,
+    "allocation": 9,
+    "credits": 5360
+  },
+  {
+    "quantum": 39,
+    "demand": 8,
+    "allocation": 6,
+    "credits": 5369
+  },
+  {
+    "quantum": 40,
+    "demand": 7,
+    "allocation": 4,
+    "credits": 5381
+  },
+  {
+    "quantum": 41,
+    "demand": 6,
+    "allocation": 4,
+    "credits": 5395
+  },
+  {
+    "quantum": 42,
+    "demand": 5,
+    "allocation": 4,
+    "credits": 5409
+  },
+  {
+    "quantum": 43,
+    "demand": 5,
+    "allocation": 5,
+    "credits": 5423
+  },
+  {
+    "quantum": 44,
+    "demand": 5,
+    "allocation": 5,
+    "credits": 5435
+  },
+  {
+    "quantum": 45,
+    "demand": 5,
+    "allocation": 5,
+    "credits": 5445
+  },
+  {
+    "quantum": 46,
+    "demand": 5,
+    "allocation": 5,
+    "credits": 5458
+  },
+  {
+    "quantum": 47,
+    "demand": 6,
+    "allocation": 6,
+    "credits": 5468
+  },
+  {
+    "quantum": 48,
+    "demand": 7,
+    "allocation": 7,
+    "credits": 5478
+  },
+  {
+    "quantum": 49,
+    "demand": 8,
+    "allocation": 8,
+    "credits": 5488
+  },
+  {
+    "quantum": 50,
+    "demand": 9,
+    "allocation": 9,
+    "credits": 5497
+  },
+  {
+    "quantum": 51,
+    "demand": 11,
+    "allocation": 11,
+    "credits": 5506
+  },
+  {
+    "quantum": 52,
+    "demand": 12,
+    "allocation": 9,
+    "credits": 5513
+  },
+  {
+    "quantum": 53,
+    "demand": 13,
+    "allocation": 12,
+    "credits": 5522
+  },
+  {
+    "quantum": 54,
+    "demand": 14,
+    "allocation": 5,
+    "credits": 5528
+  },
+  {
+    "quantum": 55,
+    "demand": 28,
+    "allocation": 10,
+    "credits": 5541
+  },
+  {
+    "quantum": 56,
+    "demand": 28,
+    "allocation": 10,
+    "credits": 5549
+  },
+  {
+    "quantum": 57,
+    "demand": 28,
+    "allocation": 10,
+    "credits": 5557
+  },
+  {
+    "quantum": 58,
+    "demand": 14,
+    "allocation": 7,
+    "credits": 5565
+  },
+  {
+    "quantum": 59,
+    "demand": 13,
+    "allocation": 10,
+    "credits": 5576
+  },
+  {
+    "quantum": 60,
+    "demand": 12,
+    "allocation": 4,
+    "credits": 5584
+  },
+  {
+    "quantum": 61,
+    "demand": 11,
+    "allocation": 4,
+    "credits": 5598
+  },
+  {
+    "quantum": 62,
+    "demand": 10,
+    "allocation": 4,
+    "credits": 5612
+  },
+  {
+    "quantum": 63,
+    "demand": 9,
+    "allocation": 9,
+    "credits": 5626
+  },
+  {
+    "quantum": 64,
+    "demand": 28,
+    "allocation": 10,
+    "credits": 5634
+  },
+  {
+    "quantum": 65,
+    "demand": 28,
+    "allocation": 5,
+    "credits": 5642
+  },
+  {
+    "quantum": 66,
+    "demand": 28,
+    "allocation": 14,
+    "credits": 5655
+  },
+  {
+    "quantum": 67,
+    "demand": 5,
+    "allocation": 5,
+    "credits": 5659
+  },
+  {
+    "quantum": 68,
+    "demand": 28,
+    "allocation": 15,
+    "credits": 5671
+  },
+  {
+    "quantum": 69,
+    "demand": 28,
+    "allocation": 12,
+    "credits": 5674
+  },
+  {
+    "quantum": 70,
+    "demand": 28,
+    "allocation": 6,
+    "credits": 5680
+  },
+  {
+    "quantum": 71,
+    "demand": 28,
+    "allocation": 14,
+    "credits": 5692
+  },
+  {
+    "quantum": 72,
+    "demand": 6,
+    "allocation": 6,
+    "credits": 5696
+  },
+  {
+    "quantum": 73,
+    "demand": 7,
+    "allocation": 7,
+    "credits": 5706
+  },
+  {
+    "quantum": 74,
+    "demand": 8,
+    "allocation": 8,
+    "credits": 5717
+  },
+  {
+    "quantum": 75,
+    "demand": 9,
+    "allocation": 6,
+    "credits": 5726
+  },
+  {
+    "quantum": 76,
+    "demand": 11,
+    "allocation": 11,
+    "credits": 5738
+  },
+  {
+    "quantum": 77,
+    "demand": 12,
+    "allocation": 4,
+    "credits": 5745
+  },
+  {
+    "quantum": 78,
+    "demand": 13,
+    "allocation": 8,
+    "credits": 5759
+  },
+  {
+    "quantum": 79,
+    "demand": 14,
+    "allocation": 4,
+    "credits": 5769
+  },
+  {
+    "quantum": 80,
+    "demand": 14,
+    "allocation": 4,
+    "credits": 5783
+  },
+  {
+    "quantum": 81,
+    "demand": 14,
+    "allocation": 4,
+    "credits": 5797
+  },
+  {
+    "quantum": 82,
+    "demand": 14,
+    "allocation": 4,
+    "credits": 5811
+  },
+  {
+    "quantum": 83,
+    "demand": 14,
+    "allocation": 11,
+    "credits": 5825
+  },
+  {
+    "quantum": 84,
+    "demand": 28,
+    "allocation": 9,
+    "credits": 5832
+  },
+  {
+    "quantum": 85,
+    "demand": 28,
+    "allocation": 7,
+    "credits": 5841
+  },
+  {
+    "quantum": 86,
+    "demand": 28,
+    "allocation": 11,
+    "credits": 5852
+  },
+  {
+    "quantum": 87,
+    "demand": 10,
+    "allocation": 9,
+    "credits": 5859
+  },
+  {
+    "quantum": 88,
+    "demand": 9,
+    "allocation": 9,
+    "credits": 5868
+  },
+  {
+    "quantum": 89,
+    "demand": 8,
+    "allocation": 8,
+    "credits": 5877
+  },
+  {
+    "quantum": 90,
+    "demand": 7,
+    "allocation": 7,
+    "credits": 5886
+  },
+  {
+    "quantum": 91,
+    "demand": 6,
+    "allocation": 6,
+    "credits": 5897
+  },
+  {
+    "quantum": 92,
+    "demand": 5,
+    "allocation": 5,
+    "credits": 5907
+  },
+  {
+    "quantum": 93,
+    "demand": 5,
+    "allocation": 5,
+    "credits": 5918
+  },
+  {
+    "quantum": 94,
+    "demand": 5,
+    "allocation": 5,
+    "credits": 5928
+  },
+  {
+    "quantum": 95,
+    "demand": 5,
+    "allocation": 5,
+    "credits": 5941
+  },
+  {
+    "quantum": 96,
+    "demand": 5,
+    "allocation": 5,
+    "credits": 5952
+  },
+  {
+    "quantum": 97,
+    "demand": 6,
+    "allocation": 6,
+    "credits": 5963
+  },
+  {
+    "quantum": 98,
+    "demand": 7,
+    "allocation": 7,
+    "credits": 5973
+  },
+  {
+    "quantum": 99,
+    "demand": 8,
+    "allocation": 8,
+    "credits": 5984
+  }
+]
